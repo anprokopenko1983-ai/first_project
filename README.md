@@ -222,6 +222,9 @@ Use this space to list resources you find helpful and would like to give credit 
 
 ## Quotes 
 
+<p align="right"> <a href="#readme-top">back to top</a> </p>
+
+
 > «Simplicity is the ultimate sophistication» — Leonardo da Vinci.
 
 <p align="right"> <a href="#readme-top">back to top</a> </p>
@@ -234,6 +237,13 @@ Use this space to list resources you find helpful and would like to give credit 
 
 <p align="right"> <a href="#readme-top">back to top</a> </p>
 
+>Наш сайт: <https://www.example.com>
+>Свяжитесь с нами: <contact@example.com>
 
+# Список дел на сегодня
 
+- [ ] Провести митинг в 10:00
+- [ ] Написать отчет
+- [x] Закончить работу над новой функцией
+- [ ] Ответить на письма
 
