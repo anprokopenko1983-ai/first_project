@@ -37,7 +37,50 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-There are many great README templates available on GitHub; however, I didn't find one that really suited my needs so I created this enhanced one. I want to create a README template so amazing that it'll be the last one you ever need -- I think this is it.
+>There are many great README templates available on GitHub; however, I didn't find one that really suited my needs so I created this enhanced one. I want to create a README template so amazing that it'll be the last one you ever need -- I think this is it.
+
+
+Пример кода на Python с подсветкой:
+```python
+def factorial(n):
+    """Вычисляет факториал числа n."""
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+result = factorial(5)
+print(f"Факториал 5 равен {result}")
+```
+***
+
+```
+Это простой блок кода без подсветки.
+Здесь может быть *звёздочка* и _подчёркивание_ — они не станут курсивом.
+Всё отобразится как есть.
+```
+
+\***
+
+Пример HTML-кода:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Моя страница</title>
+</head>
+<body>
+    <h1>Привет, мир!</h1>
+    <p>Это абзац текста.</p>
+</body>
+</html>
+```
+
+
+Используйте функцию `print()` для вывода текста. Команда `cd ~` вернёт вас в домашнюю директорию. Значение хранится в переменной `max_items_count`. Не забудьте про атрибут `src` в теге `<img>`.
+
+Чтобы написать сам бэктик внутри кода, используйте двойные бэктики для обрамления: ``Вот такой код: `echo "Hello"` ``.
+
 
 \***************
 
